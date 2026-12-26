@@ -33,7 +33,7 @@ h1,h2,h3,p,ul{margin:0;padding:0}ul{list-style:none}h2,h3{font-weight:900;line-h
 @keyframes pose{from{transform:translateY(-440px)}}
 .roue{position:absolute;left:50%;top:calc(100% - var(--d)*.43 + var(--R));--R:max(78vw,900px);width:0;height:0;transition:transform 1.25s cubic-bezier(.6,0,.15,1);transform:rotate(var(--r,0deg))}
 .entre{animation:monte 1.2s .25s var(--ease) backwards;position:absolute;inset:0}@keyframes monte{from{transform:translateY(70%) rotate(25deg)}}
-.roue img{position:absolute;width:var(--d);height:var(--d);max-width:none;left:calc(var(--d)/-2);top:calc(var(--d)/-2);transform:rotate(var(--a)) translateY(calc(var(--R)*-1)) rotate(var(--s,0deg));border-radius:50%;box-shadow:0 0 70px 8px rgba(38,12,8,.42)}
+.roue img{position:absolute;width:var(--d);height:var(--d);max-width:none;left:calc(var(--d)/-2);top:calc(var(--d)/-2);transform:rotate(var(--a)) translateY(calc(var(--R)*-1)) rotate(var(--s,0deg));filter:drop-shadow(0 0 32px rgba(38,12,8,.5))}
 .hg,.hd{position:absolute;bottom:clamp(30px,6svh,64px);z-index:3;width:min(25vw,340px)}.hg{left:var(--g)}.hd{right:var(--g);text-align:right}
 .hg p{font-weight:900;font-size:clamp(26px,2.7vw,42px);line-height:1.04;letter-spacing:-.02em;margin-bottom:22px}
 .inf h2{font-size:clamp(24px,2.5vw,38px)}.inf p{margin:8px 0 6px}.inf strong{font-size:22px;font-weight:900}.inf:not([hidden]){animation:ent .7s .35s var(--ease) backwards}@keyframes ent{from{opacity:0;transform:translateY(18px)}}
